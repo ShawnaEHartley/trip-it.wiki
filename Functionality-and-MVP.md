@@ -7,3 +7,9 @@
 * Hosting on Render
 * Production README
 
+###Bonus
+* vote for an event vs. commit to an event
+* integrate venmo splitting with committed members of each event
+>* splitting option for total trip vs. event-by-event
+* Launch mobile app / apply to be on app store
+

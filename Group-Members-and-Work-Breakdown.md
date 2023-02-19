@@ -4,7 +4,7 @@
 * Lynsie Aragon - Frontend Lead
 * Charles Tyra - Flex
 
-##Work Breakdown
+## Work Breakdown
 
 ### Overall
 * debugging - Charles
